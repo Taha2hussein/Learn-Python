@@ -1,0 +1,1500 @@
+{
+  "main": {
+    "id": "27bc7905526f7762",
+    "type": "split",
+    "children": [
+      {
+        "id": "056d98adb54cb4f3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "77edbf3bfa8ab139",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Index/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "28fafc09c67cabaf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 01 Mean.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Mean.md"
+            }
+          },
+          {
+            "id": "5d812b2c60e796e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 02 Median.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 Median.md"
+            }
+          },
+          {
+            "id": "e69163ba18e09ab2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 03 Mode.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 Mode.md"
+            }
+          },
+          {
+            "id": "e0988ab716d1d485",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 04 Range.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Range.md"
+            }
+          },
+          {
+            "id": "5cbd8205fa4be740",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 05 Variance.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Variance.md"
+            }
+          },
+          {
+            "id": "5276cb269349e070",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "daadd80a65b7b1ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 07 العلاقة بين Mean و Variance و Standard Deviation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 العلاقة بين Mean و Variance و Standard Deviation"
+            }
+          },
+          {
+            "id": "60204cf43a093288",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 07 Quartiles.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 Quartiles.md"
+            }
+          },
+          {
+            "id": "2afebe4ff8784871",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 08 Percentiles.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 08 Percentiles.md"
+            }
+          },
+          {
+            "id": "3b010a0a16d8b848",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 09 IQR.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 09 IQR.md"
+            }
+          },
+          {
+            "id": "df7c673630baccd0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 10 Outliers.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 10 Outliers.md"
+            }
+          },
+          {
+            "id": "e8e86a15a99447e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 11 Z Score.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 11 Z Score.md"
+            }
+          },
+          {
+            "id": "c949650f82518c68",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 12 Skewness.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 12 Skewness.md"
+            }
+          },
+          {
+            "id": "349078ba3e85abab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 11 Z Score.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 11 Z Score.md"
+            }
+          },
+          {
+            "id": "0e91e001a5e155a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 13 Kurtosis.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 13 Kurtosis.md"
+            }
+          },
+          {
+            "id": "47a7cd7267031a6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 01 Probability.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Probability.md"
+            }
+          },
+          {
+            "id": "531ee8a5536fa98d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 02 Conditional Probability.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 Conditional Probability.md"
+            }
+          },
+          {
+            "id": "7f8cf1d6e2e2d0cc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 03 Bayes Theorem.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 Bayes Theorem.md"
+            }
+          },
+          {
+            "id": "a7c2b19f83fdd07c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 04 Expected Value.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Expected Value.md"
+            }
+          },
+          {
+            "id": "7adedbeef5f527e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 05 Binomial Distribution.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Binomial Distribution.md"
+            }
+          },
+          {
+            "id": "edbb7054bc584d03",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 06 Normal Distribution.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 06 Normal Distribution.md"
+            }
+          },
+          {
+            "id": "b259846402dc78d3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 07 Central Limit Theorem.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 Central Limit Theorem.md"
+            }
+          },
+          {
+            "id": "b5fbfcf9fe86e2ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Correlation/📄 02 Pearson Correlation.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 Pearson Correlation.md"
+            }
+          },
+          {
+            "id": "2212acfb911ab591",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Probability/📄 07 Central Limit Theorem.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 Central Limit Theorem.md"
+            }
+          },
+          {
+            "id": "2b8af6131e44b4d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Correlation/📄 01 Covariance.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Covariance.md"
+            }
+          },
+          {
+            "id": "8c07a52cef59ced0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Correlation/📄 04 Correlation Matrix.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Correlation Matrix.md"
+            }
+          },
+          {
+            "id": "98ada5a80c5927a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Correlation/📄 05 Multicollinearity.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Multicollinearity.md"
+            }
+          },
+          {
+            "id": "e41847c5a64a2a0a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Correlation/📄 06 Correlation vs Causation.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 06 Correlation vs Causation.md"
+            }
+          },
+          {
+            "id": "aaffb7f207389867",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 07 متى أستخدم كل واحدة؟.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 متى أستخدم كل واحدة؟.md"
+            }
+          },
+          {
+            "id": "1d89f533b7729257",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 01 MSE.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 MSE.md"
+            }
+          },
+          {
+            "id": "afdb4fc95196f9e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 02 RMSE.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 RMSE.md"
+            }
+          },
+          {
+            "id": "c96f58e760682ee9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 03 MAE.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 MAE.md"
+            }
+          },
+          {
+            "id": "21894d8537056136",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 04 R² Score.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 R² Score.md"
+            }
+          },
+          {
+            "id": "3b48994a3329d6e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 05 MAPE.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 MAPE.md"
+            }
+          },
+          {
+            "id": "3629449a3a47336c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Regression Metrics/📄 07 متى أستخدم كل واحدة؟.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 متى أستخدم كل واحدة؟.md"
+            }
+          },
+          {
+            "id": "1d8354b2d8f69c05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 01 Confusion Matrix.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Confusion Matrix.md"
+            }
+          },
+          {
+            "id": "e994c59672729434",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 02 Accuracy.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 Accuracy.md"
+            }
+          },
+          {
+            "id": "0e128740194b2cf4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 03 Precision.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 Precision.md"
+            }
+          },
+          {
+            "id": "b0cc25e66f99eb0f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 04 Recall.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Recall.md"
+            }
+          },
+          {
+            "id": "202eab85c8b08ce1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 05 F1 Score.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 F1 Score.md"
+            }
+          },
+          {
+            "id": "1157754d7c74fae9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 06 ROC Curve.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 06 ROC Curve.md"
+            }
+          },
+          {
+            "id": "1f485d52158a3bc0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 07 AUC.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 AUC.md"
+            }
+          },
+          {
+            "id": "ec68d1c8bb3ff6fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 08 Log Loss.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 08 Log Loss.md"
+            }
+          },
+          {
+            "id": "0ee9d771d976b5b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classification Metrics/📄 09 متى أستخدم كل Metric.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 09 متى أستخدم كل Metric.md"
+            }
+          },
+          {
+            "id": "2e60b3891a736e54",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Finance/📄 01 CAGR.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 CAGR.md"
+            }
+          },
+          {
+            "id": "bb6ab0be48ddd3e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Finance/📄 01 CAGR.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 CAGR.md"
+            }
+          },
+          {
+            "id": "8251ff5b44b557a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 01 Cost Function.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Cost Function.md"
+            }
+          },
+          {
+            "id": "c4ddebb341198139",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 02 Gradient Descent.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 Gradient Descent.md"
+            }
+          },
+          {
+            "id": "049844c773009df9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 03 Learning Rate.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 Learning Rate.md"
+            }
+          },
+          {
+            "id": "227d2eb6d0e96746",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 04 Momentum.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Momentum.md"
+            }
+          },
+          {
+            "id": "c1c3775b405f7bd4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 05 Adam.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Adam.md"
+            }
+          },
+          {
+            "id": "9608c7aa41335a42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 05 Adam.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Adam.md"
+            }
+          },
+          {
+            "id": "c27f62a728ccf531",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 06 العلاقة بينهم.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 06 العلاقة بينهم.md"
+            }
+          },
+          {
+            "id": "4a67bd66c3ea29b1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Optimization/📄 07 متى أستخدم كل واحد؟.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 متى أستخدم كل واحد؟.md"
+            }
+          },
+          {
+            "id": "8baea7f652031014",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 01 Scalar.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Scalar.md"
+            }
+          },
+          {
+            "id": "c0b8ba8659c601b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 02 Vector.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 Vector.md"
+            }
+          },
+          {
+            "id": "4ecd42f1298d56af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 03 Matrix.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 Matrix.md"
+            }
+          },
+          {
+            "id": "03775f72ea0fdfbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 04 Dot Product.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Dot Product.md"
+            }
+          },
+          {
+            "id": "f8bf7a9bbc8001ea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 05 Matrix Multiplication.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Matrix Multiplication.md"
+            }
+          },
+          {
+            "id": "5b1fdee97d4438ae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 06 Transpose.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 06 Transpose.md"
+            }
+          },
+          {
+            "id": "4e12a1db0c495329",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 07 Determinant.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 Determinant.md"
+            }
+          },
+          {
+            "id": "9bef8114a7f6f32a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 08 Inverse Matrix.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 08 Inverse Matrix.md"
+            }
+          },
+          {
+            "id": "ca63b4a27cd9dde2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 09 Eigen Values.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 09 Eigen Values.md"
+            }
+          },
+          {
+            "id": "5d173a9e91f4274c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 10 Eigen Vectors.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 10 Eigen Vectors.md"
+            }
+          },
+          {
+            "id": "822906352ac999d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 11 Cosine Similarity.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 11 Cosine Similarity.md"
+            }
+          },
+          {
+            "id": "67a1b3fadeeca777",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linear Algebra/📄 12 العلاقة بينهم.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 12 العلاقة بينهم.md"
+            }
+          },
+          {
+            "id": "d6c16341f6f550c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 01 Sigmoid.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Sigmoid.md"
+            }
+          },
+          {
+            "id": "4970f99f84aec48e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 02 ReLU.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 02 ReLU.md"
+            }
+          },
+          {
+            "id": "31d43450c2c7cae1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 03 Softmax.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 03 Softmax.md"
+            }
+          },
+          {
+            "id": "a7031caf2944ded6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 04 Cross Entropy.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 04 Cross Entropy.md"
+            }
+          },
+          {
+            "id": "b2b5c3e7e1aac3ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 05 Backpropagation.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Backpropagation.md"
+            }
+          },
+          {
+            "id": "0cc08134a8d8f144",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 05 Backpropagation.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 05 Backpropagation.md"
+            }
+          },
+          {
+            "id": "be188d292988ed02",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 06 Batch Normalization.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 06 Batch Normalization.md"
+            }
+          },
+          {
+            "id": "8cb26a77b6ecd241",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 07 Dropout.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 07 Dropout.md"
+            }
+          },
+          {
+            "id": "c17e71bda2668cbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 08 Overfitting.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 08 Overfitting.md"
+            }
+          },
+          {
+            "id": "3482be07f22e4c59",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 09 Underfitting.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 09 Underfitting.md"
+            }
+          },
+          {
+            "id": "fbef48e9a25603b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 10 العلاقة بينهم.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 10 العلاقة بينهم.md"
+            }
+          },
+          {
+            "id": "b2f2b551cdc87724",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Deep Learning/📄 09 Underfitting.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 09 Underfitting.md"
+            }
+          },
+          {
+            "id": "4cc111e36b6a7a43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/AI Knowledge Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AI Knowledge Map.md"
+            }
+          },
+          {
+            "id": "aba65e7566570678",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Statistics Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Statistics Map.md"
+            }
+          },
+          {
+            "id": "8793e3b9cc4398ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Probability Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Probability Map.md"
+            }
+          },
+          {
+            "id": "1e2b716d3c190ceb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Correlation Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Correlation Map.md"
+            }
+          },
+          {
+            "id": "aa986b4f73e19974",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Regression Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Regression Map.md"
+            }
+          },
+          {
+            "id": "550e4d5b1e904f9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Regression Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Regression Map.md"
+            }
+          },
+          {
+            "id": "c651019db76d5c38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Classification Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Classification Map.md"
+            }
+          },
+          {
+            "id": "94bdc8039e12d2a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Optimization Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Optimization Map.md"
+            }
+          },
+          {
+            "id": "bf7746a8e9af9ad8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Optimization Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Optimization Map.md"
+            }
+          },
+          {
+            "id": "eeb54153caf7bfea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Linear Algebra Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linear Algebra Map.md"
+            }
+          },
+          {
+            "id": "ff3816041bb90c8b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Deep Learning Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Deep Learning Map.md"
+            }
+          },
+          {
+            "id": "2d1498221d5355fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maps/Machine Learning Map.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Machine Learning Map.md"
+            }
+          },
+          {
+            "id": "02fdd65484222025",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Descriptive Statistics/📄 01 Mean.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "📄 01 Mean.md"
+            }
+          }
+        ],
+        "currentTab": 91
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "922e1f286906d328",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b7a293cb64c48ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3fc2aa634501705f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2897e94122591256",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "54f629627e2f2494",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d2a00ad9dc1c9f4c",
+    "type": "split",
+    "children": [
+      {
+        "id": "7ef492e0c7fac9d8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c370fd21c8970010",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Descriptive Statistics/📄 01 Mean.md.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 📄 01 Mean.md"
+            }
+          },
+          {
+            "id": "796dfa2aeedf3f7d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Descriptive Statistics/📄 01 Mean.md.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 📄 01 Mean.md"
+            }
+          },
+          {
+            "id": "02d27e022f2bf943",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f3b7fa14e85af902",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2c49b1bb58f60b05",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Descriptive Statistics/📄 01 Mean.md.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 📄 01 Mean.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "02fdd65484222025",
+  "lastOpenFiles": [
+    "Descriptive Statistics/📄 07 Quartiles.md.md",
+    "Descriptive Statistics/📄 06 Standard Deviation.md.md",
+    "Descriptive Statistics/📄 05 Variance.md.md",
+    "Descriptive Statistics/📄 04 Range.md.md",
+    "Descriptive Statistics/📄 03 Mode.md.md",
+    "Descriptive Statistics/📄 02 Median.md.md",
+    "Descriptive Statistics/📄 01 Mean.md.md",
+    "Maps/AI Knowledge Map.md.md",
+    "Mean.md",
+    "Maps/Deep Learning Map.md.md",
+    "Maps/Linear Algebra Map.md.md",
+    "Maps/AI Brain.md.md",
+    "Maps/Optimization Map.md.md",
+    "Maps/Regression Map.md.md",
+    "Maps/Correlation Map.md.md",
+    "Maps/Probability Map.md.md",
+    "Maps/Statistics Map.md.md",
+    "Descriptive Statistics/📄 11 Z Score.md.md",
+    "Maps/Machine Learning Map.md.md",
+    "Maps/Classification Map.md.md",
+    "Deep Learning/📄 09 Underfitting.md.md",
+    "Maps",
+    "Deep Learning/📄 10 العلاقة بينهم.md.md",
+    "Deep Learning/📄 08 Overfitting.md.md",
+    "Deep Learning/📄 07 Dropout.md.md",
+    "Deep Learning/📄 06 Batch Normalization.md.md",
+    "Deep Learning/📄 05 Backpropagation.md.md",
+    "Index",
+    "Deep Learning",
+    "Linear Algebra",
+    "Optimization",
+    "Finance",
+    "Classification Metrics",
+    "Regression Metrics",
+    "Correlation",
+    "Probability"
+  ]
+}
